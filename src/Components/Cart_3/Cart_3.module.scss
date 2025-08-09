@@ -1,0 +1,41 @@
+.Cart_3 {
+  padding: 100px 150px;
+  display: flex;
+  flex-direction: column;
+  background-color: #eeeeee;
+  align-items: center;
+  justify-content: center;
+
+  @media (max-width: 1300px) {
+    padding: 50px 100px;
+  }
+
+  @media (max-width: 800px) {
+    padding: 50px 50px;
+  }
+
+  @media (max-width: 500px) {
+    padding: 50px 20px;
+  }
+}
+
+.container {
+  display: flex;
+  gap: 3vw;
+  align-items: center;
+
+  @media (max-width: 1300px) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+    @media (max-width: 800px) {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.bloc {
+  display: flex;
+  align-items: center;
+}
